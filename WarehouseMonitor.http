@@ -1,0 +1,6 @@
+@WarehouseMonitor_HostAddress = http://localhost:5036
+
+GET {{WarehouseMonitor_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
